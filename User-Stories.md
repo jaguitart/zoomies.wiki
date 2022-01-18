@@ -1,26 +1,15 @@
-User Story As a Project Manager, I want to see a completed Readme file so that I can understand more about your project.
+## ***Favicon***
+As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs.
+### **Acceptance Criteria**
 
-***
+- [ ] Favicon has been updated from the default icon provided by the project starter.
 
-Acceptance Criteria
+## ***Deploy for the first time***
+As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy changes consistently.
+### **Acceptance Criteria**
 
- Readme located at the root of your project has been updated with info from the wiki.
-See https://github.com/adamLovettApps/JamOut/blob/main/README.md for an example.
-Replace default favicon File
-
-User Story As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs.
-
-Acceptance Criteria
-
- Favicon has been updated from the default icon provided by the project starter. See https://www.favicon-generator.org/ for a simple favicon generator
-Deploy for the first time
-
-User Story As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy changes consistently.
-
-Acceptance Criteria
-
- The cloned starter app has been deployed to Heroku.
-Create About Links on the Home Page
+- [ ] The cloned starter app has been deployed to Heroku.
+- [ ] Create About Links on the Home Page
 
 ## ***Sign Up***
 As an unregistered User, I want to create an account using a sign-up form. 
@@ -70,62 +59,46 @@ As an unregistered user, I can use a Demo Account so that I can use the applicat
 - [ ] The user is redirected as if they successfully completed the Log In form.
 
 
-## ***Post Functionality Complete***
-As a registered User, I want to create a Post, including a picture and caption. 
+## ***Pet Post Functionality Complete***
+As a registered Organization-User, I want to create a Pet Post, including a picture and information of the pet. 
 ### **Acceptance Criteria**
 ### Create a Post
-- [ ] A button is available to create a post
-- [ ] A form will be displayed to add the URL of the picture and the caption. 
+- [ ] A button is available to create a pet post
+- [ ] A form will be displayed to add the picture and the information. 
 
 ### Read a Post
-- [ ] The new post will appear in the user profile, and also in the feed of the users who follow me. 
+- [ ] The new pet post will appear in the user profile, and also in the pet search. 
 
 ### Edit a Post
-- [ ] A button is available to edit my post.
-- [ ] A form will be display to edit the caption.
+- [ ] A button is available to edit the pet post by it is owner.
+- [ ] A form will be display to edit the picture and information of that specific pet post.
 
 ### Delete a Post
-- [ ] A button is available to delete my post.
+- [ ] A button is available to delete my pet post.
 
-## ***Comment Functionality Complete***
-As a registered User, I want to create a comment on any picture posted. 
+## ***Application Functionality Complete***
+As a registered User, I want to create a application for any posted pet. 
 ### **Acceptance Criteria**
-### Create a Comment
-- [ ] A text area is available to comment on any picture.
+### Create an Application
+- [ ] A form is available to apply for any posted pet.
 
-### Read Comments
-- [ ] My new comment will appear on the top of the picture’s comment section.
+### Read Applications
+- [ ] My new appliation will appear on the Organization-User profile ready to be review, reject or accepted.
 
-### Edit a Comment
-- [ ] A button is available to edit comments that I have made.
-- [ ] An input box will be displayed to edit the comment I want to change.
+### Edit an Application
+- [ ] A button is available to edit applications that I have made.
+- [ ] A form will be displayed to edit the applications I want to change.
 
-### Delete a Comment
-- [ ] A button is available to delete my comment.
+### Delete an Application
+- [ ] A button is available to delete my not reviewed by the Organization-User application.
 
-## ***Likes Functionality Complete***
-As a registered User, I want to give a like on any picture posted. 
+## ***Search Bar Functionality Complete***
+As a User, I want to be able to search pet posts. 
 ### **Acceptance Criteria**
-### Create a Like
-- [ ] An on/off like button is available to give a like to any picture posted in the small and large version of it.
+### Search a Pet Post
+- [ ] A Search bar will be display at the nav bar that let me find a pet post.
 
-### View Likes
-- [ ] A counter for all likes of a given post will appear on the bottom of the picture, after the caption.
-
-### Unlike
-- [ ] A button is available to unlike any pictured I have already liked.
-
-
-## ***Photo Feed Functionality Complete***
-As a registered User, I want to be able to see all the pictures posted by those I follow.
+## ***Filter Functionality Complete***
+As a User, I want to be able to see all the pet posted and be able to filter them on the pet search.
 ### **Acceptance Criteria**
-- [ ] As a logged in user, I will be able to see the posts of those I follow on my home feed, ordered by date.
-
-## ***Follow Functionality Complete***
-As a registered User, I want to follow another user profile and see their posts. 
-### **Acceptance Criteria**
-### Create a Follow
-- [ ] An on/off follow button is available to any user on the platform.
-- [ ] Followed users posts will be displayed on my main page (Photo Feed).
-### Delete a Follow
-- [ ] A button is available to unfollow any followed user.
+- [ ] I will be able to see the pet posts filtered by specific categories.
