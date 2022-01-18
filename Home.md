@@ -1,4 +1,4 @@
-## Zoomies ## is an online, searchable database of animals who need homes. Where Oganizations can create accounts and use the plataform to increase the effectiveness of pet adoption and Users can search, look and apply for the adoption of one of those pups and kitts!
+**Zoomies** is an online, searchable database of animals who need homes. Where Oganizations can create accounts and use the plataform to increase the effectiveness of pet adoption and Users can search, look and apply for the adoption of one of those pups and kitts!
 
 ## [Database Schema](https://github.com/jaguitart/zoomies/wiki/Database-Schema)
 Schema of the PostgresQL database
