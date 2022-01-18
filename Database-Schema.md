@@ -1,6 +1,6 @@
 [Database Diagram](https://dbdiagram.io/d/61e751f3bb7a646986fa5ca0)
 
-[Database Diagram](<iframe width="560" height="315" src='https://dbdiagram.io/embed/61e751f3bb7a646986fa5ca0'> </iframe>)
+[Database Diagram]()
 
 ## Users
 | column          | data type | details               |
