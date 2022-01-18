@@ -1,6 +1,6 @@
 [Database Diagram](https://dbdiagram.io/d/61e751f3bb7a646986fa5ca0)
 
-![Database Diagram]()
+![Database Diagram](https://dbdiagram.io/embed/61e751f3bb7a646986fa5ca0')
 
 ## Users
 | column          | data type | details               |
