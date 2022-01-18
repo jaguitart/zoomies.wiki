@@ -1,16 +1,3 @@
-## ***Favicon***
-As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs.
-### **Acceptance Criteria**
-
-- [ ] Favicon has been updated from the default icon provided by the project starter.
-
-## ***Deploy for the first time***
-As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy changes consistently.
-### **Acceptance Criteria**
-
-- [ ] The cloned starter app has been deployed to Heroku.
-- [ ] Create About Links on the Home Page
-
 ## ***Sign Up***
 As an unregistered User, I want to create an account using a sign-up form. 
 ### **Acceptance Criteria**
@@ -102,3 +89,16 @@ As a User, I want to be able to search pet posts.
 As a User, I want to be able to see all the pet posted and be able to filter them on the pet search.
 ### **Acceptance Criteria**
 - [ ] I will be able to see the pet posts filtered by specific categories.
+
+## ***Favicon***
+As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs.
+### **Acceptance Criteria**
+
+- [ ] Favicon has been updated from the default icon provided by the project starter.
+
+## ***Deploy for the first time***
+As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy changes consistently.
+### **Acceptance Criteria**
+
+- [ ] The cloned starter app has been deployed to Heroku.
+- [ ] Create About Links on the Home Page
