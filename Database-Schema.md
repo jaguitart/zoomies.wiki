@@ -2,6 +2,8 @@
 
 ![Database Diagram](https://i.imgur.com/ZCCWIPA.png)
 
+***
+
 ## Users
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
