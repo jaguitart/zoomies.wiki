@@ -1,6 +1,6 @@
 [Database Diagram](https://dbdiagram.io/d/61e751f3bb7a646986fa5ca0)
 
-![Database Diagram](https://imgur.com/ZCCWIPA)
+![Database Diagram](https://i.imgur.com/ZCCWIPA.png)
 
 ## Users
 | column          | data type | details               |
