@@ -58,7 +58,7 @@
 | created_at        | timestamp |                        |
 
 
-## applications
+## Applications
 | column       | data type | details               |
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
