@@ -1,5 +1,5 @@
-## Loging/Signin form
-![Loging/Signin form](https://i.imgur.com/vTt4Mbj.png)
+## Login/Signin form
+![Login/Signin form](https://i.imgur.com/vTt4Mbj.png)
 
 ## Pet Search
 ![Pet Search](https://i.imgur.com/jEWIANi.png)
